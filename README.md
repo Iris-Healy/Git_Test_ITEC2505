@@ -1,1 +1,1 @@
-# Git_Test_ITEC2505
+Git VSCode connection test
